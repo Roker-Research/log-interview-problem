@@ -1,0 +1,500 @@
+132.27.57.235 - - [26/Feb/2026:00:03:46 +0000] "PATCH /api/settings HTTP/1.1" 200 47832 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.108
+212.119.8.115 - - [26/Feb/2026:00:05:14 +0000] "POST /api/signup HTTP/1.1" 403 6197 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.115
+132.27.57.235 - bob [26/Feb/2026:00:07:53 +0000] "POST /api/orders HTTP/1.1" 200 35869 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.83
+153.104.78.41 - - [26/Feb/2026:00:08:26 +0000] "GET /api/products HTTP/1.1" 200 4799 "-" "curl/7.88.1" 0.54
+75.204.218.60 - bob [26/Feb/2026:00:10:24 +0000] "POST /api/orders HTTP/1.1" 200 33216 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.343
+34.167.189.102 - - [26/Feb/2026:00:14:55 +0000] "GET /api/orders/123 HTTP/1.1" 404 36280 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.454
+132.27.57.235 - frank [26/Feb/2026:00:16:21 +0000] "GET /api/metrics HTTP/1.1" 400 627 "https://google.com" "python-requests/2.31.0" 0.522
+105.131.124.168 - - [26/Feb/2026:00:18:33 +0000] "POST /api/orders HTTP/1.1" 200 36823 "https://example.com" "-" 1.957
+231.184.25.247 - - [26/Feb/2026:00:25:46 +0000] "POST /api/login HTTP/1.1" 200 11719 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.657
+182.5.132.93 - - [26/Feb/2026:00:34:09 +0000] "POST /api/signup HTTP/1.1" 200 10816 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.492
+145.92.77.22 - - [26/Feb/2026:00:39:52 +0000] "GET /api/metrics HTTP/1.1" 200 11891 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.288
+173.158.61.209 - alice [26/Feb/2026:00:42:18 +0000] "DELETE /api/users/42 HTTP/1.1" 200 26325 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.083
+145.92.77.22 - frank [26/Feb/2026:00:52:45 +0000] "GET /index.html HTTP/1.1" 200 41038 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.269
+49.165.111.99 - - [26/Feb/2026:00:58:29 +0000] "GET /health HTTP/1.1" 500 36684 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.186
+124.231.30.229 - - [26/Feb/2026:01:00:46 +0000] "PUT /api/users/7 HTTP/1.1" 302 27818 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.583
+19.197.94.98 - - [26/Feb/2026:01:01:32 +0000] "GET /api/metrics HTTP/1.1" 401 7547 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.011
+245.54.5.73 - frank [26/Feb/2026:01:05:53 +0000] "GET /api/metrics HTTP/1.1" 200 7549 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.862
+1.170.88.91 - - [26/Feb/2026:01:07:19 +0000] "DELETE /api/users/42 HTTP/1.1" 500 3208 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.699
+132.27.57.235 - frank [26/Feb/2026:01:13:51 +0000] "GET /api/search?q=shoes HTTP/1.1" 201 44899 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.204
+124.231.30.229 - - [26/Feb/2026:01:18:01 +0000] "GET /index.html HTTP/1.1" 201 7595 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.892
+132.27.57.235 - - [26/Feb/2026:01:19:38 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 18342 "-" "curl/7.88.1" 0.864
+2.132.217.78 - bob [26/Feb/2026:01:22:00 +0000] "GET /api/metrics HTTP/1.1" 404 32977 "https://example.com" "-" 0.055
+30.126.48.23 - - [26/Feb/2026:01:24:46 +0000] "GET /static/app.js HTTP/1.1" 400 50397 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.122
+231.184.25.247 - - [26/Feb/2026:01:26:31 +0000] "DELETE /api/users/42 HTTP/1.1" 400 33045 "-" "curl/7.88.1" 0.391
+125.180.70.189 - - [26/Feb/2026:01:27:17 +0000] "POST /api/orders HTTP/1.1" 200 15604 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.914
+233.251.211.2 - alice [26/Feb/2026:01:29:57 +0000] "GET /favicon.ico HTTP/1.1" 401 14901 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.004
+223.96.53.77 - bob [26/Feb/2026:01:33:14 +0000] "PATCH /api/settings HTTP/1.1" 200 32295 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.986
+2.132.217.78 - - [26/Feb/2026:01:39:19 +0000] "GET /health HTTP/1.1" 200 44398 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.899
+246.92.49.119 - - [26/Feb/2026:01:40:11 +0000] "GET /about HTTP/1.1" 302 36431 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.08
+182.5.132.93 - - [26/Feb/2026:01:47:51 +0000] "GET /api/products HTTP/1.1" 204 39845 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.492
+246.92.49.119 - - [26/Feb/2026:01:50:52 +0000] "GET /api/users HTTP/1.1" 200 43104 "-" "-" 1.212
+173.158.61.209 - - [26/Feb/2026:01:51:25 +0000] "GET /favicon.ico HTTP/1.1" 404 16691 "https://example.com/home" "curl/7.88.1" 2.106
+231.184.25.247 - - [26/Feb/2026:01:53:42 +0000] "GET /favicon.ico HTTP/1.1" 200 31545 "-" "python-requests/2.31.0" 1.349
+30.126.48.23 - alice [26/Feb/2026:01:58:43 +0000] "GET /index.html HTTP/1.1" 201 37970 "-" "-" 0.085
+2.74.165.92 - frank [26/Feb/2026:01:59:24 +0000] "POST /api/signup HTTP/1.1" 200 46934 "-" "curl/7.88.1" 1.23
+193.9.50.227 - - [26/Feb/2026:01:59:45 +0000] "GET /about HTTP/1.1" 204 30723 "https://example.com/home" "-" 1.635
+223.96.53.77 - bob [26/Feb/2026:02:00:00 +0000] "GET /contact HTTP/1.1" 302 12264 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.194
+34.167.189.102 - - [26/Feb/2026:02:01:33 +0000] "GET /index.html HTTP/1.1" 200 18923 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.786
+125.180.70.189 - - [26/Feb/2026:02:07:41 +0000] "GET /index.html HTTP/1.1" 204 38207 "-" "-" 1.224
+34.167.189.102 - - [26/Feb/2026:02:08:30 +0000] "GET /health HTTP/1.1" 302 31047 "https://example.com/home" "python-requests/2.31.0" 2.44
+63.127.50.184 - - [26/Feb/2026:02:10:03 +0000] "POST /api/login HTTP/1.1" 200 225 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.391
+173.169.205.142 - - [26/Feb/2026:02:13:09 +0000] "GET /api/search?q=shoes HTTP/1.1" 401 33192 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.005
+145.92.77.22 - - [26/Feb/2026:02:13:58 +0000] "POST /api/login HTTP/1.1" 200 50154 "-" "-" 1.641
+138.230.15.222 - bob [26/Feb/2026:02:15:20 +0000] "GET /static/style.css HTTP/1.1" 200 23474 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.5
+182.5.132.93 - bob [26/Feb/2026:02:17:06 +0000] "GET /static/app.js HTTP/1.1" 200 19048 "-" "curl/7.88.1" 1.331
+51.157.118.11 - - [26/Feb/2026:02:20:18 +0000] "GET /api/users HTTP/1.1" 403 23236 "-" "python-requests/2.31.0" 0.213
+1.170.88.91 - bob [26/Feb/2026:02:26:47 +0000] "GET /api/metrics HTTP/1.1" 200 43042 "-" "python-requests/2.31.0" 0.237
+173.169.205.142 - - [26/Feb/2026:02:27:25 +0000] "DELETE /api/users/42 HTTP/1.1" 200 7723 "-" "python-requests/2.31.0" 1.89
+145.92.77.22 - - [26/Feb/2026:02:30:10 +0000] "PATCH /api/settings HTTP/1.1" 201 43641 "https://example.com/home" "curl/7.88.1" 0.261
+153.104.78.41 - frank [26/Feb/2026:02:31:27 +0000] "GET /index.html HTTP/1.1" 404 19854 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.758
+173.158.61.209 - - [26/Feb/2026:02:33:48 +0000] "POST /api/orders HTTP/1.1" 201 7638 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.767
+125.180.70.189 - - [26/Feb/2026:02:34:57 +0000] "GET /health HTTP/1.1" 200 4774 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.487
+2.132.217.78 - - [26/Feb/2026:02:41:34 +0000] "POST /api/login HTTP/1.1" 302 37982 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.479
+49.165.111.99 - - [26/Feb/2026:02:42:50 +0000] "GET /api/products HTTP/1.1" 404 28615 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.984
+245.54.5.73 - - [26/Feb/2026:02:45:38 +0000] "GET /index.html HTTP/1.1" 200 4282 "https://google.com" "curl/7.88.1" 0.523
+19.197.94.98 - - [26/Feb/2026:02:56:03 +0000] "POST /api/signup HTTP/1.1" 200 27752 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.216
+1.170.88.91 - bob [26/Feb/2026:02:56:19 +0000] "GET /contact HTTP/1.1" 200 23140 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.633
+2.74.165.92 - - [26/Feb/2026:02:57:08 +0000] "PUT /api/users/7 HTTP/1.1" 200 31744 "https://example.com/home" "python-requests/2.31.0" 1.133
+138.230.15.222 - bob [26/Feb/2026:02:57:32 +0000] "GET /api/users HTTP/1.1" 500 2958 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.483
+34.167.189.102 - - [26/Feb/2026:02:58:32 +0000] "GET /favicon.ico HTTP/1.1" 200 4100 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.204
+30.126.48.23 - - [26/Feb/2026:03:00:14 +0000] "GET /api/orders/123 HTTP/1.1" 200 9713 "https://example.com" "-" 2.051
+1.170.88.91 - - [26/Feb/2026:03:01:12 +0000] "GET /api/products HTTP/1.1" 301 48948 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.001
+223.96.53.77 - - [26/Feb/2026:03:04:31 +0000] "GET /favicon.ico HTTP/1.1" 200 42825 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.515
+245.54.5.73 - - [26/Feb/2026:03:07:18 +0000] "GET /api/products HTTP/1.1" 200 30248 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.795
+2.132.217.78 - frank [26/Feb/2026:03:14:10 +0000] "GET /api/products HTTP/1.1" 201 32563 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.224
+2.74.165.92 - bob [26/Feb/2026:03:22:04 +0000] "GET /favicon.ico HTTP/1.1" 503 15301 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.488
+246.92.49.119 - - [26/Feb/2026:03:23:25 +0000] "GET /static/style.css HTTP/1.1" 200 40380 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.254
+233.251.211.2 - - [26/Feb/2026:03:25:03 +0000] "GET /index.html HTTP/1.1" 200 46266 "https://google.com" "curl/7.88.1" 1.606
+2.132.217.78 - alice [26/Feb/2026:03:28:01 +0000] "POST /api/orders HTTP/1.1" 204 4959 "-" "-" 1.446
+246.92.49.119 - frank [26/Feb/2026:03:29:31 +0000] "GET /api/users HTTP/1.1" 200 9266 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.751
+2.74.165.92 - - [26/Feb/2026:03:39:45 +0000] "GET /contact HTTP/1.1" 302 13591 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.738
+125.180.70.189 - - [26/Feb/2026:03:47:48 +0000] "PATCH /api/settings HTTP/1.1" 200 30535 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.577
+30.126.48.23 - alice [26/Feb/2026:03:51:21 +0000] "GET /health HTTP/1.1" 404 48353 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.098
+132.27.57.235 - - [26/Feb/2026:03:58:04 +0000] "GET /health HTTP/1.1" 403 18379 "https://google.com" "-" 1.75
+32.44.5.72 - - [26/Feb/2026:03:58:26 +0000] "GET /api/users HTTP/1.1" 200 17716 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.164
+153.104.78.41 - - [26/Feb/2026:04:03:07 +0000] "PUT /api/users/7 HTTP/1.1" 401 50461 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.095
+231.184.25.247 - bob [26/Feb/2026:04:03:59 +0000] "DELETE /api/users/42 HTTP/1.1" 400 30953 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.817
+138.230.15.222 - - [26/Feb/2026:04:04:16 +0000] "PUT /api/users/7 HTTP/1.1" 401 3656 "https://example.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.521
+223.96.53.77 - - [26/Feb/2026:04:04:41 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 49944 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.019
+125.180.70.189 - frank [26/Feb/2026:04:07:18 +0000] "GET /contact HTTP/1.1" 200 24168 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.976
+173.169.205.142 - - [26/Feb/2026:04:11:53 +0000] "GET /api/users HTTP/1.1" 200 31722 "-" "-" 0.244
+173.158.61.209 - - [26/Feb/2026:04:12:20 +0000] "GET /about HTTP/1.1" 200 48196 "-" "-" 1.648
+132.27.57.235 - - [26/Feb/2026:04:12:37 +0000] "POST /api/login HTTP/1.1" 200 42347 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.93
+52.230.175.37 - - [26/Feb/2026:04:14:34 +0000] "POST /api/orders HTTP/1.1" 200 1072 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.897
+32.44.5.72 - - [26/Feb/2026:04:15:52 +0000] "POST /api/signup HTTP/1.1" 500 20851 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.436
+246.92.49.119 - - [26/Feb/2026:04:16:03 +0000] "GET /static/style.css HTTP/1.1" 200 38637 "https://example.com" "-" 1.276
+173.158.61.209 - alice [26/Feb/2026:04:18:30 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 39638 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.764
+153.104.78.41 - - [26/Feb/2026:04:22:03 +0000] "GET /static/style.css HTTP/1.1" 200 27860 "https://example.com/home" "python-requests/2.31.0" 2.497
+52.230.175.37 - alice [26/Feb/2026:04:29:07 +0000] "POST /api/signup HTTP/1.1" 200 5600 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.264
+19.197.94.98 - alice [26/Feb/2026:04:37:47 +0000] "GET /contact HTTP/1.1" 403 3958 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.022
+193.9.50.227 - frank [26/Feb/2026:04:41:05 +0000] "GET /about HTTP/1.1" 200 47469 "-" "curl/7.88.1" 1.409
+125.180.70.189 - - [26/Feb/2026:04:49:25 +0000] "POST /api/signup HTTP/1.1" 200 50540 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.253
+173.158.61.209 - - [26/Feb/2026:04:53:08 +0000] "POST /api/login HTTP/1.1" 200 3001 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.494
+246.92.49.119 - - [26/Feb/2026:04:53:21 +0000] "GET /static/app.js HTTP/1.1" 200 40993 "https://example.com/home" "python-requests/2.31.0" 2.248
+233.251.211.2 - bob [26/Feb/2026:05:00:09 +0000] "PATCH /api/settings HTTP/1.1" 302 25468 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.471
+132.27.57.235 - alice [26/Feb/2026:05:02:19 +0000] "GET /api/users HTTP/1.1" 200 18442 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.197
+51.157.118.11 - - [26/Feb/2026:05:07:53 +0000] "GET /static/app.js HTTP/1.1" 201 20460 "https://example.com" "python-requests/2.31.0" 0.039
+233.251.211.2 - - [26/Feb/2026:05:11:40 +0000] "GET /health HTTP/1.1" 404 19404 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.554
+212.119.8.115 - - [26/Feb/2026:05:12:00 +0000] "GET /index.html HTTP/1.1" 200 11268 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.264
+105.131.124.168 - - [26/Feb/2026:05:12:46 +0000] "PUT /api/users/7 HTTP/1.1" 200 6691 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.756
+2.74.165.92 - - [26/Feb/2026:05:15:50 +0000] "GET /index.html HTTP/1.1" 200 12920 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.837
+132.27.57.235 - - [26/Feb/2026:05:20:41 +0000] "GET /about HTTP/1.1" 204 50888 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.667
+32.44.5.72 - - [26/Feb/2026:05:25:09 +0000] "PUT /api/users/7 HTTP/1.1" 200 33840 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.133
+223.96.53.77 - - [26/Feb/2026:05:26:20 +0000] "GET /api/products HTTP/1.1" 200 22934 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.685
+223.96.53.77 - - [26/Feb/2026:05:27:29 +0000] "PATCH /api/settings HTTP/1.1" 200 33676 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.266
+75.204.218.60 - - [26/Feb/2026:05:29:00 +0000] "GET /api/orders/123 HTTP/1.1" 500 2457 "-" "-" 2.28
+132.27.57.235 - alice [26/Feb/2026:05:29:42 +0000] "GET /api/products HTTP/1.1" 404 20504 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.01
+124.231.30.229 - - [26/Feb/2026:05:30:02 +0000] "GET /api/search?q=shoes HTTP/1.1" 503 34686 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.937
+32.44.5.72 - - [26/Feb/2026:05:30:29 +0000] "GET /contact HTTP/1.1" 200 23343 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.465
+132.27.57.235 - frank [26/Feb/2026:05:31:19 +0000] "POST /api/login HTTP/1.1" 200 9511 "-" "-" 0.653
+34.167.189.102 - - [26/Feb/2026:05:37:18 +0000] "POST /api/login HTTP/1.1" 500 2618 "-" "python-requests/2.31.0" 2.484
+138.230.15.222 - - [26/Feb/2026:05:39:02 +0000] "PUT /api/users/7 HTTP/1.1" 401 16362 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.162
+212.119.8.115 - - [26/Feb/2026:05:39:26 +0000] "GET /api/users HTTP/1.1" 200 31186 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.851
+34.167.189.102 - alice [26/Feb/2026:05:41:09 +0000] "GET /contact HTTP/1.1" 200 25339 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.939
+2.132.217.78 - - [26/Feb/2026:05:41:16 +0000] "PATCH /api/settings HTTP/1.1" 200 2778 "https://example.com/home" "-" 1.684
+145.92.77.22 - - [26/Feb/2026:05:45:05 +0000] "GET /static/app.js HTTP/1.1" 200 274 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.887
+52.230.175.37 - frank [26/Feb/2026:05:46:09 +0000] "GET /static/app.js HTTP/1.1" 200 31376 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.306
+245.54.5.73 - alice [26/Feb/2026:05:47:39 +0000] "GET /favicon.ico HTTP/1.1" 200 13890 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.376
+173.169.205.142 - bob [26/Feb/2026:05:49:01 +0000] "GET /api/products HTTP/1.1" 200 28061 "-" "python-requests/2.31.0" 2.399
+245.54.5.73 - bob [26/Feb/2026:05:50:24 +0000] "DELETE /api/users/42 HTTP/1.1" 200 38225 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.938
+182.5.132.93 - - [26/Feb/2026:05:51:59 +0000] "GET /api/metrics HTTP/1.1" 400 44659 "-" "python-requests/2.31.0" 0.926
+75.204.218.60 - - [26/Feb/2026:05:53:19 +0000] "PUT /api/users/7 HTTP/1.1" 201 31666 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.409
+231.184.25.247 - bob [26/Feb/2026:05:56:18 +0000] "GET /about HTTP/1.1" 200 16351 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.502
+173.169.205.142 - - [26/Feb/2026:05:57:01 +0000] "PATCH /api/settings HTTP/1.1" 200 21973 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.173
+138.230.15.222 - frank [26/Feb/2026:05:59:56 +0000] "GET /index.html HTTP/1.1" 200 16674 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.137
+75.204.218.60 - - [26/Feb/2026:06:01:48 +0000] "GET /api/orders/123 HTTP/1.1" 500 22995 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.196
+153.104.78.41 - bob [26/Feb/2026:06:04:21 +0000] "GET /api/products HTTP/1.1" 200 8516 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.518
+145.92.77.22 - alice [26/Feb/2026:06:09:55 +0000] "GET /about HTTP/1.1" 302 32300 "https://example.com" "python-requests/2.31.0" 0.195
+75.204.218.60 - bob [26/Feb/2026:06:10:31 +0000] "GET /contact HTTP/1.1" 204 37754 "-" "-" 0.015
+19.197.94.98 - bob [26/Feb/2026:06:12:54 +0000] "GET /api/orders/123 HTTP/1.1" 200 21439 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.25
+2.132.217.78 - - [26/Feb/2026:06:17:55 +0000] "GET /health HTTP/1.1" 201 46805 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.848
+246.92.49.119 - frank [26/Feb/2026:06:20:08 +0000] "GET /api/metrics HTTP/1.1" 200 41281 "https://example.com/home" "curl/7.88.1" 0.565
+246.92.49.119 - bob [26/Feb/2026:06:23:41 +0000] "GET /api/metrics HTTP/1.1" 403 43926 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.47
+124.231.30.229 - - [26/Feb/2026:06:28:04 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 31184 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.783
+124.231.30.229 - - [26/Feb/2026:06:28:34 +0000] "PATCH /api/settings HTTP/1.1" 301 31137 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.048
+125.180.70.189 - - [26/Feb/2026:06:28:51 +0000] "GET /api/users HTTP/1.1" 404 41558 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.144
+212.119.8.115 - bob [26/Feb/2026:06:31:19 +0000] "POST /api/login HTTP/1.1" 200 24681 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.249
+2.132.217.78 - bob [26/Feb/2026:06:32:08 +0000] "GET /static/style.css HTTP/1.1" 201 13390 "https://example.com/home" "python-requests/2.31.0" 0.215
+1.170.88.91 - frank [26/Feb/2026:06:32:18 +0000] "GET /api/search?q=shoes HTTP/1.1" 500 12921 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.441
+49.165.111.99 - - [26/Feb/2026:06:33:24 +0000] "POST /api/orders HTTP/1.1" 200 20204 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.297
+34.167.189.102 - - [26/Feb/2026:06:35:46 +0000] "GET /static/style.css HTTP/1.1" 200 10668 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.032
+212.119.8.115 - - [26/Feb/2026:06:35:53 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 50574 "-" "python-requests/2.31.0" 2.041
+193.9.50.227 - alice [26/Feb/2026:06:36:52 +0000] "PATCH /api/settings HTTP/1.1" 200 20626 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.065
+52.230.175.37 - frank [26/Feb/2026:06:43:05 +0000] "GET /health HTTP/1.1" 204 43176 "https://example.com/home" "-" 1.939
+105.131.124.168 - - [26/Feb/2026:06:48:21 +0000] "GET /api/metrics HTTP/1.1" 200 37331 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.093
+34.167.189.102 - - [26/Feb/2026:06:48:24 +0000] "DELETE /api/users/42 HTTP/1.1" 200 47137 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.746
+105.131.124.168 - - [26/Feb/2026:06:48:58 +0000] "POST /api/login HTTP/1.1" 404 22863 "-" "-" 1.764
+212.119.8.115 - - [26/Feb/2026:06:52:26 +0000] "POST /api/login HTTP/1.1" 404 26452 "https://example.com/home" "python-requests/2.31.0" 1.477
+30.126.48.23 - - [26/Feb/2026:06:52:43 +0000] "GET /static/app.js HTTP/1.1" 200 42850 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.049
+153.104.78.41 - - [26/Feb/2026:06:56:10 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 981 "-" "-" 1.003
+212.119.8.115 - - [26/Feb/2026:06:57:04 +0000] "GET /static/style.css HTTP/1.1" 404 463 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.804
+49.165.111.99 - - [26/Feb/2026:06:58:56 +0000] "POST /api/login HTTP/1.1" 301 38244 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.363
+2.74.165.92 - frank [26/Feb/2026:07:04:56 +0000] "GET /contact HTTP/1.1" 200 25354 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.414
+231.184.25.247 - alice [26/Feb/2026:07:07:41 +0000] "GET /api/orders/123 HTTP/1.1" 302 23677 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.151
+132.27.57.235 - - [26/Feb/2026:07:12:59 +0000] "GET /health HTTP/1.1" 200 42229 "-" "-" 0.556
+245.54.5.73 - frank [26/Feb/2026:07:13:25 +0000] "POST /api/login HTTP/1.1" 201 7958 "-" "-" 1.836
+138.230.15.222 - - [26/Feb/2026:07:14:55 +0000] "GET /favicon.ico HTTP/1.1" 200 30178 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.722
+49.165.111.99 - - [26/Feb/2026:07:15:36 +0000] "GET /contact HTTP/1.1" 201 29369 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.77
+34.167.189.102 - - [26/Feb/2026:07:20:24 +0000] "PUT /api/users/7 HTTP/1.1" 201 38636 "-" "curl/7.88.1" 0.199
+51.157.118.11 - frank [26/Feb/2026:07:20:53 +0000] "GET /about HTTP/1.1" 403 43074 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.119
+233.251.211.2 - alice [26/Feb/2026:07:22:42 +0000] "POST /api/orders HTTP/1.1" 200 333 "https://google.com" "-" 2.172
+153.104.78.41 - alice [26/Feb/2026:07:22:48 +0000] "GET /index.html HTTP/1.1" 200 43361 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.306
+85.211.26.32 - - [26/Feb/2026:07:22:57 +0000] "GET /api/metrics HTTP/1.1" 200 32311 "-" "-" 2.014
+105.131.124.168 - - [26/Feb/2026:07:23:05 +0000] "PATCH /api/settings HTTP/1.1" 200 6782 "-" "-" 0.707
+231.184.25.247 - bob [26/Feb/2026:07:25:59 +0000] "PUT /api/users/7 HTTP/1.1" 201 5846 "-" "-" 0.086
+2.74.165.92 - frank [26/Feb/2026:07:26:40 +0000] "POST /api/orders HTTP/1.1" 200 2268 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.495
+233.251.211.2 - - [26/Feb/2026:07:30:44 +0000] "POST /api/login HTTP/1.1" 401 27867 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.95
+212.119.8.115 - - [26/Feb/2026:07:36:42 +0000] "GET /contact HTTP/1.1" 200 37016 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.504
+52.230.175.37 - - [26/Feb/2026:07:36:52 +0000] "GET /api/products HTTP/1.1" 200 13177 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.718
+124.231.30.229 - alice [26/Feb/2026:07:37:08 +0000] "POST /api/orders HTTP/1.1" 200 14597 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.695
+2.132.217.78 - - [26/Feb/2026:07:42:33 +0000] "GET /api/metrics HTTP/1.1" 400 23142 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.02
+182.5.132.93 - alice [26/Feb/2026:07:47:37 +0000] "PUT /api/users/7 HTTP/1.1" 204 36906 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.001
+49.165.111.99 - bob [26/Feb/2026:07:57:25 +0000] "POST /api/orders HTTP/1.1" 200 24226 "https://google.com" "-" 1.095
+51.157.118.11 - - [26/Feb/2026:07:58:11 +0000] "GET /health HTTP/1.1" 200 32834 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.119
+85.211.26.32 - bob [26/Feb/2026:07:59:08 +0000] "POST /api/login HTTP/1.1" 200 27685 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.098
+223.96.53.77 - - [26/Feb/2026:08:00:43 +0000] "GET /about HTTP/1.1" 200 24615 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.737
+30.126.48.23 - - [26/Feb/2026:08:01:28 +0000] "POST /api/signup HTTP/1.1" 200 49995 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.726
+85.211.26.32 - - [26/Feb/2026:08:05:06 +0000] "POST /api/login HTTP/1.1" 200 49870 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.945
+182.5.132.93 - frank [26/Feb/2026:08:05:28 +0000] "GET /index.html HTTP/1.1" 200 28193 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.519
+245.54.5.73 - - [26/Feb/2026:08:06:25 +0000] "GET /index.html HTTP/1.1" 200 45442 "https://example.com" "python-requests/2.31.0" 1.439
+63.127.50.184 - bob [26/Feb/2026:08:06:39 +0000] "GET /index.html HTTP/1.1" 200 313 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.096
+153.104.78.41 - alice [26/Feb/2026:08:08:29 +0000] "GET /about HTTP/1.1" 302 42825 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.677
+245.54.5.73 - - [26/Feb/2026:08:09:16 +0000] "PATCH /api/settings HTTP/1.1" 200 20509 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.647
+138.230.15.222 - - [26/Feb/2026:08:09:18 +0000] "GET /static/app.js HTTP/1.1" 200 11454 "-" "python-requests/2.31.0" 0.977
+52.230.175.37 - bob [26/Feb/2026:08:11:27 +0000] "GET /api/users HTTP/1.1" 200 37850 "https://example.com/home" "-" 1.663
+2.74.165.92 - - [26/Feb/2026:08:18:11 +0000] "POST /api/login HTTP/1.1" 404 26193 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.508
+30.126.48.23 - bob [26/Feb/2026:08:18:14 +0000] "POST /api/orders HTTP/1.1" 200 27535 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.448
+2.74.165.92 - frank [26/Feb/2026:08:20:54 +0000] "GET /contact HTTP/1.1" 301 44773 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.789
+173.169.205.142 - - [26/Feb/2026:08:23:39 +0000] "POST /api/orders HTTP/1.1" 200 21710 "https://example.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.014
+125.180.70.189 - - [26/Feb/2026:08:28:57 +0000] "GET /health HTTP/1.1" 201 35091 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.176
+30.126.48.23 - - [26/Feb/2026:08:53:00 +0000] "POST /api/signup HTTP/1.1" 200 47154 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.588
+245.54.5.73 - - [26/Feb/2026:08:54:45 +0000] "POST /api/signup HTTP/1.1" 401 15219 "-" "curl/7.88.1" 2.19
+75.204.218.60 - - [26/Feb/2026:09:00:54 +0000] "GET /static/style.css HTTP/1.1" 201 36213 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.737
+32.44.5.72 - bob [26/Feb/2026:09:05:25 +0000] "DELETE /api/users/42 HTTP/1.1" 401 22822 "-" "python-requests/2.31.0" 0.405
+2.74.165.92 - alice [26/Feb/2026:09:06:59 +0000] "DELETE /api/users/42 HTTP/1.1" 302 48987 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.611
+34.167.189.102 - - [26/Feb/2026:09:10:13 +0000] "POST /api/signup HTTP/1.1" 200 48574 "-" "python-requests/2.31.0" 0.281
+49.165.111.99 - frank [26/Feb/2026:09:10:26 +0000] "GET /about HTTP/1.1" 200 4553 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.834
+223.96.53.77 - alice [26/Feb/2026:09:12:30 +0000] "PUT /api/users/7 HTTP/1.1" 204 51176 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.736
+138.230.15.222 - - [26/Feb/2026:09:15:59 +0000] "GET /api/search?q=shoes HTTP/1.1" 401 9148 "https://google.com" "-" 0.975
+132.27.57.235 - - [26/Feb/2026:09:17:33 +0000] "POST /api/signup HTTP/1.1" 500 45651 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.241
+30.126.48.23 - - [26/Feb/2026:09:18:30 +0000] "GET /api/search?q=shoes HTTP/1.1" 403 23910 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.714
+34.167.189.102 - frank [26/Feb/2026:09:23:53 +0000] "POST /api/login HTTP/1.1" 200 13406 "-" "-" 2.303
+212.119.8.115 - - [26/Feb/2026:09:24:56 +0000] "GET /health HTTP/1.1" 200 561 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.337
+193.9.50.227 - bob [26/Feb/2026:09:25:40 +0000] "GET /api/metrics HTTP/1.1" 200 12091 "https://example.com/home" "curl/7.88.1" 1.056
+231.184.25.247 - - [26/Feb/2026:09:36:18 +0000] "GET /api/products HTTP/1.1" 200 50092 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.533
+19.197.94.98 - - [26/Feb/2026:09:43:15 +0000] "POST /api/signup HTTP/1.1" 200 7254 "-" "-" 2.115
+173.169.205.142 - alice [26/Feb/2026:09:44:15 +0000] "GET /api/orders/123 HTTP/1.1" 200 17121 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.198
+85.211.26.32 - - [26/Feb/2026:09:44:38 +0000] "GET /api/search?q=shoes HTTP/1.1" 302 42726 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.252
+223.96.53.77 - - [26/Feb/2026:09:45:15 +0000] "GET /health HTTP/1.1" 403 24258 "https://google.com" "curl/7.88.1" 1.139
+182.5.132.93 - - [26/Feb/2026:09:48:08 +0000] "POST /api/orders HTTP/1.1" 301 5480 "-" "curl/7.88.1" 2.209
+138.230.15.222 - - [26/Feb/2026:09:59:44 +0000] "GET /contact HTTP/1.1" 200 16349 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.558
+223.96.53.77 - bob [26/Feb/2026:10:00:08 +0000] "POST /api/signup HTTP/1.1" 200 12515 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.574
+173.169.205.142 - - [26/Feb/2026:10:07:08 +0000] "PATCH /api/settings HTTP/1.1" 404 43340 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.888
+124.231.30.229 - bob [26/Feb/2026:10:08:22 +0000] "GET /api/users HTTP/1.1" 404 10509 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.246
+182.5.132.93 - - [26/Feb/2026:10:10:07 +0000] "GET /api/orders/123 HTTP/1.1" 200 19657 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.014
+1.170.88.91 - - [26/Feb/2026:10:11:19 +0000] "POST /api/login HTTP/1.1" 301 26461 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.15
+173.158.61.209 - - [26/Feb/2026:10:11:25 +0000] "DELETE /api/users/42 HTTP/1.1" 200 33296 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.573
+63.127.50.184 - alice [26/Feb/2026:10:14:34 +0000] "GET /api/metrics HTTP/1.1" 200 49953 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.646
+153.104.78.41 - - [26/Feb/2026:10:14:50 +0000] "GET /favicon.ico HTTP/1.1" 200 33662 "-" "-" 0.993
+32.44.5.72 - alice [26/Feb/2026:10:15:27 +0000] "GET /api/orders/123 HTTP/1.1" 200 28209 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.648
+124.231.30.229 - - [26/Feb/2026:10:22:08 +0000] "POST /api/signup HTTP/1.1" 500 17561 "https://example.com/home" "-" 1.972
+246.92.49.119 - - [26/Feb/2026:10:22:16 +0000] "GET /favicon.ico HTTP/1.1" 200 48963 "https://example.com/home" "curl/7.88.1" 2.119
+173.169.205.142 - - [26/Feb/2026:10:23:41 +0000] "POST /api/signup HTTP/1.1" 200 48554 "-" "-" 0.33
+2.74.165.92 - - [26/Feb/2026:10:25:30 +0000] "POST /api/login HTTP/1.1" 302 37529 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.224
+124.231.30.229 - - [26/Feb/2026:10:26:13 +0000] "POST /api/login HTTP/1.1" 200 17002 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.856
+173.158.61.209 - - [26/Feb/2026:10:30:27 +0000] "GET /static/style.css HTTP/1.1" 200 23088 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.343
+223.96.53.77 - alice [26/Feb/2026:10:31:37 +0000] "PUT /api/users/7 HTTP/1.1" 302 41012 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.987
+246.92.49.119 - - [26/Feb/2026:10:35:23 +0000] "PATCH /api/settings HTTP/1.1" 401 25649 "-" "curl/7.88.1" 1.904
+233.251.211.2 - - [26/Feb/2026:10:45:28 +0000] "GET /api/users HTTP/1.1" 200 18568 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.343
+75.204.218.60 - - [26/Feb/2026:10:45:49 +0000] "GET /favicon.ico HTTP/1.1" 200 18529 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.228
+212.119.8.115 - - [26/Feb/2026:10:46:26 +0000] "POST /api/orders HTTP/1.1" 200 39778 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.546
+246.92.49.119 - alice [26/Feb/2026:10:47:06 +0000] "DELETE /api/users/42 HTTP/1.1" 200 29652 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.475
+145.92.77.22 - alice [26/Feb/2026:10:47:58 +0000] "POST /api/orders HTTP/1.1" 401 50281 "-" "python-requests/2.31.0" 1.354
+1.170.88.91 - - [26/Feb/2026:10:54:17 +0000] "GET /health HTTP/1.1" 400 44167 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.584
+19.197.94.98 - frank [26/Feb/2026:10:56:02 +0000] "GET /contact HTTP/1.1" 200 4992 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.258
+63.127.50.184 - - [26/Feb/2026:10:57:11 +0000] "DELETE /api/users/42 HTTP/1.1" 404 3663 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.509
+51.157.118.11 - - [26/Feb/2026:10:57:14 +0000] "GET /static/app.js HTTP/1.1" 200 51184 "-" "-" 0.614
+173.158.61.209 - alice [26/Feb/2026:10:57:37 +0000] "POST /api/login HTTP/1.1" 200 13054 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.159
+125.180.70.189 - - [26/Feb/2026:11:05:53 +0000] "GET /static/app.js HTTP/1.1" 200 19918 "https://google.com" "curl/7.88.1" 1.707
+246.92.49.119 - - [26/Feb/2026:11:06:46 +0000] "GET /api/orders/123 HTTP/1.1" 200 49557 "https://example.com/home" "-" 0.222
+138.230.15.222 - - [26/Feb/2026:11:08:37 +0000] "GET /favicon.ico HTTP/1.1" 302 48312 "-" "python-requests/2.31.0" 1.017
+105.131.124.168 - alice [26/Feb/2026:11:11:29 +0000] "DELETE /api/users/42 HTTP/1.1" 201 42715 "-" "-" 1.677
+193.9.50.227 - - [26/Feb/2026:11:12:21 +0000] "GET /about HTTP/1.1" 200 41706 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.753
+30.126.48.23 - - [26/Feb/2026:11:15:24 +0000] "POST /api/login HTTP/1.1" 401 39804 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.602
+173.158.61.209 - bob [26/Feb/2026:11:15:50 +0000] "PUT /api/users/7 HTTP/1.1" 200 46674 "-" "python-requests/2.31.0" 1.749
+32.44.5.72 - alice [26/Feb/2026:11:17:30 +0000] "GET /index.html HTTP/1.1" 200 40200 "-" "curl/7.88.1" 0.941
+19.197.94.98 - - [26/Feb/2026:11:17:56 +0000] "POST /api/orders HTTP/1.1" 500 35659 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.098
+125.180.70.189 - - [26/Feb/2026:11:18:02 +0000] "GET /api/users HTTP/1.1" 200 45019 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.514
+233.251.211.2 - bob [26/Feb/2026:11:26:03 +0000] "GET /api/users HTTP/1.1" 200 39958 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.35
+233.251.211.2 - - [26/Feb/2026:11:27:10 +0000] "GET /api/orders/123 HTTP/1.1" 204 12845 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.594
+138.230.15.222 - - [26/Feb/2026:11:27:14 +0000] "GET /api/search?q=shoes HTTP/1.1" 404 12214 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.153
+63.127.50.184 - - [26/Feb/2026:11:30:15 +0000] "GET /static/app.js HTTP/1.1" 200 1257 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.728
+145.92.77.22 - frank [26/Feb/2026:11:31:35 +0000] "GET /api/products HTTP/1.1" 200 5267 "https://example.com/home" "-" 1.876
+1.170.88.91 - - [26/Feb/2026:11:32:36 +0000] "POST /api/orders HTTP/1.1" 404 16263 "https://example.com/home" "curl/7.88.1" 0.079
+124.231.30.229 - - [26/Feb/2026:11:35:40 +0000] "POST /api/signup HTTP/1.1" 404 16638 "-" "curl/7.88.1" 1.528
+173.169.205.142 - - [26/Feb/2026:11:36:05 +0000] "PUT /api/users/7 HTTP/1.1" 401 11673 "https://example.com/home" "curl/7.88.1" 1.472
+132.27.57.235 - - [26/Feb/2026:11:37:59 +0000] "GET /api/search?q=shoes HTTP/1.1" 301 18975 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.645
+63.127.50.184 - - [26/Feb/2026:11:39:32 +0000] "GET /index.html HTTP/1.1" 200 25906 "https://example.com/home" "-" 0.064
+124.231.30.229 - - [26/Feb/2026:11:43:34 +0000] "GET /health HTTP/1.1" 200 14995 "https://example.com/home" "curl/7.88.1" 0.756
+125.180.70.189 - - [26/Feb/2026:11:44:08 +0000] "GET /favicon.ico HTTP/1.1" 200 50257 "-" "-" 0.791
+153.104.78.41 - - [26/Feb/2026:11:47:32 +0000] "DELETE /api/users/42 HTTP/1.1" 200 3216 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.46
+145.92.77.22 - - [26/Feb/2026:11:47:32 +0000] "PATCH /api/settings HTTP/1.1" 500 48020 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.106
+32.44.5.72 - frank [26/Feb/2026:11:48:52 +0000] "POST /api/login HTTP/1.1" 200 25261 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.399
+1.170.88.91 - - [26/Feb/2026:11:55:09 +0000] "GET /contact HTTP/1.1" 200 9046 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.629
+173.169.205.142 - - [26/Feb/2026:11:59:02 +0000] "POST /api/orders HTTP/1.1" 200 28260 "-" "-" 1.35
+30.126.48.23 - - [26/Feb/2026:12:01:31 +0000] "POST /api/signup HTTP/1.1" 401 31936 "-" "curl/7.88.1" 1.966
+32.44.5.72 - - [26/Feb/2026:12:06:07 +0000] "GET /contact HTTP/1.1" 200 5415 "https://google.com" "curl/7.88.1" 1.646
+85.211.26.32 - - [26/Feb/2026:12:07:10 +0000] "GET /api/products HTTP/1.1" 200 8537 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.389
+231.184.25.247 - - [26/Feb/2026:12:09:09 +0000] "GET /api/orders/123 HTTP/1.1" 200 41894 "-" "-" 2.481
+223.96.53.77 - - [26/Feb/2026:12:10:24 +0000] "GET /api/search?q=shoes HTTP/1.1" 301 47745 "-" "curl/7.88.1" 0.792
+2.132.217.78 - alice [26/Feb/2026:12:12:15 +0000] "POST /api/login HTTP/1.1" 200 33020 "https://google.com" "-" 1.251
+34.167.189.102 - - [26/Feb/2026:12:15:54 +0000] "GET /api/users HTTP/1.1" 204 39065 "-" "python-requests/2.31.0" 1.924
+173.158.61.209 - - [26/Feb/2026:12:18:22 +0000] "GET /static/app.js HTTP/1.1" 404 12347 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.591
+233.251.211.2 - - [26/Feb/2026:12:19:27 +0000] "GET /api/orders/123 HTTP/1.1" 302 21089 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.066
+75.204.218.60 - - [26/Feb/2026:12:19:51 +0000] "GET /health HTTP/1.1" 204 40394 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.364
+105.131.124.168 - alice [26/Feb/2026:12:20:01 +0000] "POST /api/orders HTTP/1.1" 200 8060 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.957
+19.197.94.98 - - [26/Feb/2026:12:20:18 +0000] "GET /static/style.css HTTP/1.1" 404 25038 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.419
+30.126.48.23 - - [26/Feb/2026:12:24:06 +0000] "GET /health HTTP/1.1" 200 37913 "https://google.com" "curl/7.88.1" 0.179
+132.27.57.235 - alice [26/Feb/2026:12:30:06 +0000] "GET /about HTTP/1.1" 200 8104 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.319
+49.165.111.99 - - [26/Feb/2026:12:45:16 +0000] "GET /api/products HTTP/1.1" 201 31129 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.224
+124.231.30.229 - frank [26/Feb/2026:12:46:04 +0000] "POST /api/signup HTTP/1.1" 200 41963 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.575
+223.96.53.77 - frank [26/Feb/2026:12:47:47 +0000] "GET /about HTTP/1.1" 301 5302 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.329
+231.184.25.247 - - [26/Feb/2026:12:51:20 +0000] "GET /health HTTP/1.1" 302 21216 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.755
+30.126.48.23 - bob [26/Feb/2026:12:51:38 +0000] "GET /api/products HTTP/1.1" 200 47733 "https://google.com" "python-requests/2.31.0" 0.936
+124.231.30.229 - - [26/Feb/2026:12:52:03 +0000] "POST /api/signup HTTP/1.1" 204 1424 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.041
+246.92.49.119 - - [26/Feb/2026:12:54:45 +0000] "PATCH /api/settings HTTP/1.1" 200 37560 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.057
+231.184.25.247 - - [26/Feb/2026:12:57:50 +0000] "GET /api/metrics HTTP/1.1" 503 10104 "https://example.com" "curl/7.88.1" 2.294
+132.27.57.235 - bob [26/Feb/2026:12:59:02 +0000] "POST /api/orders HTTP/1.1" 200 42250 "-" "curl/7.88.1" 0.233
+19.197.94.98 - - [26/Feb/2026:13:01:56 +0000] "GET /api/users HTTP/1.1" 404 47889 "https://google.com" "curl/7.88.1" 1.455
+63.127.50.184 - - [26/Feb/2026:13:04:29 +0000] "GET /about HTTP/1.1" 200 33922 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.337
+19.197.94.98 - frank [26/Feb/2026:13:05:20 +0000] "GET /api/products HTTP/1.1" 200 26792 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.521
+63.127.50.184 - bob [26/Feb/2026:13:07:38 +0000] "POST /api/login HTTP/1.1" 200 9137 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.958
+138.230.15.222 - - [26/Feb/2026:13:08:26 +0000] "PATCH /api/settings HTTP/1.1" 200 28831 "-" "python-requests/2.31.0" 1.275
+32.44.5.72 - alice [26/Feb/2026:13:09:47 +0000] "GET /api/users HTTP/1.1" 401 30666 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.711
+132.27.57.235 - - [26/Feb/2026:13:10:23 +0000] "GET /api/orders/123 HTTP/1.1" 401 49334 "-" "python-requests/2.31.0" 0.376
+193.9.50.227 - - [26/Feb/2026:13:10:50 +0000] "GET /contact HTTP/1.1" 200 34395 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.803
+1.170.88.91 - bob [26/Feb/2026:13:12:21 +0000] "POST /api/orders HTTP/1.1" 201 46160 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.539
+231.184.25.247 - frank [26/Feb/2026:13:18:38 +0000] "GET /about HTTP/1.1" 200 32807 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.32
+233.251.211.2 - - [26/Feb/2026:13:19:38 +0000] "GET /api/search?q=shoes HTTP/1.1" 500 35556 "-" "python-requests/2.31.0" 0.828
+49.165.111.99 - - [26/Feb/2026:13:21:00 +0000] "GET /api/metrics HTTP/1.1" 200 38720 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.789
+145.92.77.22 - - [26/Feb/2026:13:22:26 +0000] "GET /api/search?q=shoes HTTP/1.1" 302 22928 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.21
+231.184.25.247 - - [26/Feb/2026:13:24:31 +0000] "GET /api/products HTTP/1.1" 200 41882 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.343
+138.230.15.222 - - [26/Feb/2026:13:27:19 +0000] "GET /static/app.js HTTP/1.1" 301 816 "https://example.com/home" "curl/7.88.1" 0.628
+51.157.118.11 - - [26/Feb/2026:13:28:21 +0000] "PUT /api/users/7 HTTP/1.1" 200 11189 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.184
+193.9.50.227 - - [26/Feb/2026:13:28:24 +0000] "GET /api/orders/123 HTTP/1.1" 201 41261 "-" "curl/7.88.1" 1.802
+223.96.53.77 - alice [26/Feb/2026:13:30:30 +0000] "GET /api/products HTTP/1.1" 200 943 "-" "python-requests/2.31.0" 0.358
+182.5.132.93 - - [26/Feb/2026:13:35:22 +0000] "GET /api/products HTTP/1.1" 201 5456 "https://example.com" "python-requests/2.31.0" 0.983
+245.54.5.73 - frank [26/Feb/2026:13:37:59 +0000] "GET /static/app.js HTTP/1.1" 201 31015 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.031
+153.104.78.41 - - [26/Feb/2026:13:43:43 +0000] "GET /static/app.js HTTP/1.1" 401 14144 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.102
+124.231.30.229 - - [26/Feb/2026:13:44:00 +0000] "GET /api/products HTTP/1.1" 200 18817 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.245
+2.74.165.92 - - [26/Feb/2026:13:55:04 +0000] "DELETE /api/users/42 HTTP/1.1" 200 42029 "https://example.com" "python-requests/2.31.0" 0.404
+153.104.78.41 - - [26/Feb/2026:13:55:07 +0000] "GET /api/metrics HTTP/1.1" 302 11673 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.481
+51.157.118.11 - - [26/Feb/2026:13:57:08 +0000] "DELETE /api/users/42 HTTP/1.1" 200 30114 "-" "curl/7.88.1" 2.123
+30.126.48.23 - - [26/Feb/2026:13:57:22 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 46445 "https://example.com/home" "-" 0.605
+2.132.217.78 - - [26/Feb/2026:13:58:03 +0000] "GET /about HTTP/1.1" 200 26912 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.12
+2.74.165.92 - alice [26/Feb/2026:13:58:39 +0000] "GET /favicon.ico HTTP/1.1" 200 41441 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.354
+132.27.57.235 - - [26/Feb/2026:13:59:40 +0000] "GET /api/products HTTP/1.1" 200 47838 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.352
+63.127.50.184 - - [26/Feb/2026:14:17:07 +0000] "GET /api/orders/123 HTTP/1.1" 200 2812 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.157
+182.5.132.93 - frank [26/Feb/2026:14:17:15 +0000] "GET /api/metrics HTTP/1.1" 200 46420 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.705
+2.74.165.92 - bob [26/Feb/2026:14:18:08 +0000] "GET /api/orders/123 HTTP/1.1" 200 49634 "https://google.com" "python-requests/2.31.0" 0.569
+85.211.26.32 - - [26/Feb/2026:14:29:54 +0000] "GET /api/orders/123 HTTP/1.1" 302 22106 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.505
+105.131.124.168 - - [26/Feb/2026:14:30:00 +0000] "GET /index.html HTTP/1.1" 404 9075 "-" "python-requests/2.31.0" 1.536
+124.231.30.229 - - [26/Feb/2026:14:31:35 +0000] "GET /index.html HTTP/1.1" 400 616 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.138
+32.44.5.72 - - [26/Feb/2026:14:33:12 +0000] "GET /health HTTP/1.1" 201 46003 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.196
+223.96.53.77 - - [26/Feb/2026:14:36:14 +0000] "GET /contact HTTP/1.1" 200 31726 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.439
+2.74.165.92 - frank [26/Feb/2026:14:45:05 +0000] "GET /api/users HTTP/1.1" 200 21375 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.851
+32.44.5.72 - - [26/Feb/2026:14:47:28 +0000] "DELETE /api/users/42 HTTP/1.1" 401 3882 "-" "-" 0.392
+52.230.175.37 - - [26/Feb/2026:14:56:30 +0000] "GET /api/users HTTP/1.1" 404 49602 "-" "curl/7.88.1" 2.011
+173.169.205.142 - - [26/Feb/2026:15:01:47 +0000] "POST /api/signup HTTP/1.1" 201 28491 "-" "curl/7.88.1" 1.208
+125.180.70.189 - bob [26/Feb/2026:15:02:29 +0000] "PATCH /api/settings HTTP/1.1" 200 5887 "https://example.com/home" "-" 0.572
+246.92.49.119 - - [26/Feb/2026:15:11:50 +0000] "GET /api/products HTTP/1.1" 204 29118 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.534
+145.92.77.22 - - [26/Feb/2026:15:17:56 +0000] "POST /api/orders HTTP/1.1" 403 28328 "-" "curl/7.88.1" 0.155
+2.74.165.92 - - [26/Feb/2026:15:23:09 +0000] "GET /health HTTP/1.1" 500 5491 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.696
+34.167.189.102 - frank [26/Feb/2026:15:23:27 +0000] "POST /api/signup HTTP/1.1" 200 8761 "-" "python-requests/2.31.0" 1.387
+223.96.53.77 - - [26/Feb/2026:15:33:02 +0000] "GET /favicon.ico HTTP/1.1" 200 22288 "https://example.com/home" "curl/7.88.1" 1.63
+125.180.70.189 - frank [26/Feb/2026:15:35:18 +0000] "GET /contact HTTP/1.1" 201 18977 "-" "curl/7.88.1" 2.032
+132.27.57.235 - - [26/Feb/2026:15:37:43 +0000] "GET /favicon.ico HTTP/1.1" 200 3640 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.36
+2.74.165.92 - - [26/Feb/2026:15:39:02 +0000] "GET /favicon.ico HTTP/1.1" 200 11169 "-" "python-requests/2.31.0" 1.555
+32.44.5.72 - - [26/Feb/2026:15:41:58 +0000] "POST /api/login HTTP/1.1" 404 43558 "https://google.com" "python-requests/2.31.0" 1.048
+2.132.217.78 - frank [26/Feb/2026:15:44:56 +0000] "GET /api/orders/123 HTTP/1.1" 401 15185 "-" "-" 0.889
+231.184.25.247 - - [26/Feb/2026:15:46:45 +0000] "GET /api/metrics HTTP/1.1" 200 25818 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.569
+132.27.57.235 - frank [26/Feb/2026:15:47:01 +0000] "GET /api/metrics HTTP/1.1" 204 43380 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.291
+182.5.132.93 - - [26/Feb/2026:15:47:03 +0000] "GET /api/metrics HTTP/1.1" 400 1561 "-" "curl/7.88.1" 0.51
+1.170.88.91 - - [26/Feb/2026:15:47:27 +0000] "DELETE /api/users/42 HTTP/1.1" 200 34470 "https://example.com/home" "python-requests/2.31.0" 2.319
+32.44.5.72 - frank [26/Feb/2026:15:53:21 +0000] "GET /api/orders/123 HTTP/1.1" 200 47229 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.155
+2.74.165.92 - - [26/Feb/2026:15:56:05 +0000] "GET /contact HTTP/1.1" 404 40491 "https://example.com" "python-requests/2.31.0" 0.408
+233.251.211.2 - - [26/Feb/2026:15:56:39 +0000] "GET /static/style.css HTTP/1.1" 200 47818 "https://example.com/home" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.151
+63.127.50.184 - - [26/Feb/2026:15:57:37 +0000] "PUT /api/users/7 HTTP/1.1" 200 4886 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.062
+51.157.118.11 - - [26/Feb/2026:16:06:33 +0000] "DELETE /api/users/42 HTTP/1.1" 404 18607 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.683
+63.127.50.184 - bob [26/Feb/2026:16:11:37 +0000] "GET /api/orders/123 HTTP/1.1" 200 14869 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.948
+2.74.165.92 - frank [26/Feb/2026:16:12:46 +0000] "GET /health HTTP/1.1" 200 48502 "-" "-" 2.42
+34.167.189.102 - - [26/Feb/2026:16:16:33 +0000] "GET /static/style.css HTTP/1.1" 200 21164 "-" "python-requests/2.31.0" 2.479
+173.158.61.209 - - [26/Feb/2026:16:24:47 +0000] "GET /static/style.css HTTP/1.1" 200 30497 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.671
+125.180.70.189 - - [26/Feb/2026:16:29:57 +0000] "GET /api/users HTTP/1.1" 200 45037 "-" "python-requests/2.31.0" 1.082
+75.204.218.60 - - [26/Feb/2026:16:34:35 +0000] "DELETE /api/users/42 HTTP/1.1" 200 36043 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.961
+212.119.8.115 - bob [26/Feb/2026:16:35:40 +0000] "GET /health HTTP/1.1" 400 3143 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.169
+132.27.57.235 - frank [26/Feb/2026:16:37:10 +0000] "POST /api/orders HTTP/1.1" 200 21173 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.901
+75.204.218.60 - - [26/Feb/2026:16:41:18 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 7670 "-" "python-requests/2.31.0" 0.762
+2.74.165.92 - - [26/Feb/2026:16:44:53 +0000] "GET /health HTTP/1.1" 200 16337 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.874
+153.104.78.41 - - [26/Feb/2026:16:48:37 +0000] "GET /api/orders/123 HTTP/1.1" 200 14515 "https://example.com" "-" 2.23
+145.92.77.22 - alice [26/Feb/2026:16:49:21 +0000] "GET /favicon.ico HTTP/1.1" 200 13950 "-" "curl/7.88.1" 1.251
+233.251.211.2 - alice [26/Feb/2026:16:52:03 +0000] "GET /favicon.ico HTTP/1.1" 200 40842 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.86
+75.204.218.60 - - [26/Feb/2026:16:53:08 +0000] "GET /index.html HTTP/1.1" 404 27725 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.82
+132.27.57.235 - alice [26/Feb/2026:16:53:57 +0000] "GET /health HTTP/1.1" 201 6350 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.098
+75.204.218.60 - - [26/Feb/2026:17:03:03 +0000] "GET /api/search?q=shoes HTTP/1.1" 400 10862 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.961
+246.92.49.119 - - [26/Feb/2026:17:03:58 +0000] "DELETE /api/users/42 HTTP/1.1" 200 13463 "-" "curl/7.88.1" 2.027
+173.169.205.142 - - [26/Feb/2026:17:05:09 +0000] "GET /api/metrics HTTP/1.1" 201 21414 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.24
+246.92.49.119 - - [26/Feb/2026:17:06:08 +0000] "GET /static/style.css HTTP/1.1" 200 27802 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.07
+51.157.118.11 - - [26/Feb/2026:17:11:16 +0000] "GET /contact HTTP/1.1" 200 21719 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.932
+132.27.57.235 - - [26/Feb/2026:17:11:22 +0000] "POST /api/orders HTTP/1.1" 201 26962 "-" "-" 1.583
+231.184.25.247 - bob [26/Feb/2026:17:15:25 +0000] "DELETE /api/users/42 HTTP/1.1" 404 5983 "https://example.com" "-" 2.076
+245.54.5.73 - - [26/Feb/2026:17:16:43 +0000] "GET /api/metrics HTTP/1.1" 200 6117 "-" "curl/7.88.1" 0.525
+233.251.211.2 - - [26/Feb/2026:17:20:09 +0000] "GET /index.html HTTP/1.1" 401 20953 "-" "python-requests/2.31.0" 1.125
+75.204.218.60 - frank [26/Feb/2026:17:21:55 +0000] "GET /favicon.ico HTTP/1.1" 200 45993 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.446
+125.180.70.189 - frank [26/Feb/2026:17:22:33 +0000] "GET /health HTTP/1.1" 400 32053 "https://example.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.646
+63.127.50.184 - - [26/Feb/2026:17:25:10 +0000] "GET /static/style.css HTTP/1.1" 400 35415 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.004
+153.104.78.41 - - [26/Feb/2026:17:28:41 +0000] "POST /api/login HTTP/1.1" 200 42041 "-" "curl/7.88.1" 0.482
+223.96.53.77 - - [26/Feb/2026:17:41:46 +0000] "GET /api/orders/123 HTTP/1.1" 200 21826 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.384
+246.92.49.119 - - [26/Feb/2026:17:43:25 +0000] "GET /static/app.js HTTP/1.1" 403 13898 "https://google.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.873
+124.231.30.229 - - [26/Feb/2026:17:48:32 +0000] "GET /static/style.css HTTP/1.1" 200 13313 "-" "curl/7.88.1" 0.964
+173.158.61.209 - - [26/Feb/2026:18:16:36 +0000] "GET /about HTTP/1.1" 500 46981 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.314
+75.204.218.60 - - [26/Feb/2026:18:18:43 +0000] "PUT /api/users/7 HTTP/1.1" 200 17996 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.55
+173.169.205.142 - frank [26/Feb/2026:18:21:25 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 37956 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.886
+233.251.211.2 - - [26/Feb/2026:18:29:27 +0000] "GET /health HTTP/1.1" 401 13600 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.919
+75.204.218.60 - - [26/Feb/2026:18:30:45 +0000] "GET /api/orders/123 HTTP/1.1" 200 37312 "https://example.com/home" "python-requests/2.31.0" 1.813
+51.157.118.11 - - [26/Feb/2026:18:32:32 +0000] "GET /about HTTP/1.1" 401 9305 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.855
+173.158.61.209 - bob [26/Feb/2026:18:34:44 +0000] "PUT /api/users/7 HTTP/1.1" 401 12111 "-" "curl/7.88.1" 0.637
+245.54.5.73 - frank [26/Feb/2026:18:34:51 +0000] "GET /favicon.ico HTTP/1.1" 200 29916 "https://example.com/home" "-" 0.488
+173.158.61.209 - bob [26/Feb/2026:18:35:20 +0000] "PUT /api/users/7 HTTP/1.1" 301 38464 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.002
+246.92.49.119 - - [26/Feb/2026:18:40:28 +0000] "DELETE /api/users/42 HTTP/1.1" 200 41547 "https://example.com" "curl/7.88.1" 1.142
+145.92.77.22 - - [26/Feb/2026:18:44:06 +0000] "GET /api/metrics HTTP/1.1" 200 44011 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.891
+233.251.211.2 - - [26/Feb/2026:18:49:13 +0000] "GET /api/orders/123 HTTP/1.1" 204 16957 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.653
+138.230.15.222 - - [26/Feb/2026:18:49:27 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 47863 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.026
+173.169.205.142 - frank [26/Feb/2026:18:49:33 +0000] "POST /api/login HTTP/1.1" 200 3688 "-" "python-requests/2.31.0" 1.457
+49.165.111.99 - - [26/Feb/2026:18:50:24 +0000] "DELETE /api/users/42 HTTP/1.1" 401 1248 "https://example.com" "python-requests/2.31.0" 0.404
+231.184.25.247 - - [26/Feb/2026:18:51:09 +0000] "PUT /api/users/7 HTTP/1.1" 200 2415 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.562
+125.180.70.189 - frank [26/Feb/2026:18:51:20 +0000] "GET /favicon.ico HTTP/1.1" 200 17836 "-" "-" 1.671
+105.131.124.168 - - [26/Feb/2026:18:56:13 +0000] "DELETE /api/users/42 HTTP/1.1" 200 20653 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.063
+173.158.61.209 - - [26/Feb/2026:18:56:36 +0000] "GET /api/products HTTP/1.1" 200 43501 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.142
+2.74.165.92 - - [26/Feb/2026:18:57:47 +0000] "GET /api/orders/123 HTTP/1.1" 200 8777 "https://google.com" "python-requests/2.31.0" 1.722
+153.104.78.41 - frank [26/Feb/2026:18:59:53 +0000] "GET /index.html HTTP/1.1" 400 21869 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.248
+30.126.48.23 - - [26/Feb/2026:19:06:41 +0000] "GET /index.html HTTP/1.1" 200 26675 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.351
+246.92.49.119 - - [26/Feb/2026:19:08:27 +0000] "POST /api/orders HTTP/1.1" 200 17547 "https://google.com" "-" 1.791
+173.158.61.209 - - [26/Feb/2026:19:10:08 +0000] "DELETE /api/users/42 HTTP/1.1" 200 45586 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.129
+30.126.48.23 - alice [26/Feb/2026:19:15:19 +0000] "PUT /api/users/7 HTTP/1.1" 200 43983 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.41
+125.180.70.189 - - [26/Feb/2026:19:18:06 +0000] "GET /index.html HTTP/1.1" 200 34616 "-" "-" 1.733
+212.119.8.115 - - [26/Feb/2026:19:18:42 +0000] "GET /health HTTP/1.1" 200 31831 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.9
+63.127.50.184 - - [26/Feb/2026:19:24:19 +0000] "GET /contact HTTP/1.1" 200 25681 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.221
+212.119.8.115 - alice [26/Feb/2026:19:25:15 +0000] "PATCH /api/settings HTTP/1.1" 404 47137 "https://example.com" "python-requests/2.31.0" 2.136
+32.44.5.72 - frank [26/Feb/2026:19:28:24 +0000] "GET /api/users HTTP/1.1" 500 47886 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.412
+2.74.165.92 - alice [26/Feb/2026:19:41:48 +0000] "GET /favicon.ico HTTP/1.1" 201 23081 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.406
+1.170.88.91 - - [26/Feb/2026:19:41:54 +0000] "GET /api/orders/123 HTTP/1.1" 404 39966 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.096
+34.167.189.102 - - [26/Feb/2026:19:44:15 +0000] "POST /api/orders HTTP/1.1" 204 30468 "https://example.com" "-" 0.894
+30.126.48.23 - alice [26/Feb/2026:19:44:55 +0000] "GET /about HTTP/1.1" 403 10907 "-" "python-requests/2.31.0" 0.492
+49.165.111.99 - - [26/Feb/2026:19:46:36 +0000] "POST /api/signup HTTP/1.1" 404 50950 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.042
+75.204.218.60 - frank [26/Feb/2026:19:47:44 +0000] "GET /static/app.js HTTP/1.1" 200 25791 "https://example.com/home" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.203
+52.230.175.37 - - [26/Feb/2026:19:54:52 +0000] "GET /static/style.css HTTP/1.1" 200 44076 "https://example.com" "curl/7.88.1" 1.627
+2.74.165.92 - - [26/Feb/2026:19:55:29 +0000] "POST /api/orders HTTP/1.1" 500 7580 "-" "curl/7.88.1" 0.972
+124.231.30.229 - - [26/Feb/2026:19:55:29 +0000] "POST /api/signup HTTP/1.1" 400 32287 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.152
+51.157.118.11 - - [26/Feb/2026:20:00:05 +0000] "PUT /api/users/7 HTTP/1.1" 200 15345 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.761
+51.157.118.11 - bob [26/Feb/2026:20:01:12 +0000] "GET /static/app.js HTTP/1.1" 200 35445 "https://example.com/home" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.096
+138.230.15.222 - bob [26/Feb/2026:20:02:13 +0000] "GET /static/app.js HTTP/1.1" 201 13692 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.274
+145.92.77.22 - - [26/Feb/2026:20:08:04 +0000] "GET /contact HTTP/1.1" 200 38649 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.246
+49.165.111.99 - - [26/Feb/2026:20:08:35 +0000] "PATCH /api/settings HTTP/1.1" 301 40621 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.436
+193.9.50.227 - - [26/Feb/2026:20:10:40 +0000] "GET /favicon.ico HTTP/1.1" 200 43041 "https://google.com" "curl/7.88.1" 0.378
+246.92.49.119 - - [26/Feb/2026:20:13:13 +0000] "GET /api/orders/123 HTTP/1.1" 400 50498 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.387
+231.184.25.247 - - [26/Feb/2026:20:19:19 +0000] "GET /static/style.css HTTP/1.1" 404 41025 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.525
+132.27.57.235 - - [26/Feb/2026:20:19:37 +0000] "POST /api/signup HTTP/1.1" 201 18142 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.739
+145.92.77.22 - - [26/Feb/2026:20:19:38 +0000] "GET /health HTTP/1.1" 200 28224 "https://example.com" "curl/7.88.1" 0.167
+30.126.48.23 - - [26/Feb/2026:20:22:15 +0000] "GET /health HTTP/1.1" 200 45475 "https://google.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 1.891
+138.230.15.222 - bob [26/Feb/2026:20:36:13 +0000] "PUT /api/users/7 HTTP/1.1" 301 3391 "https://example.com/home" "curl/7.88.1" 2.102
+125.180.70.189 - alice [26/Feb/2026:20:36:15 +0000] "GET /api/orders/123 HTTP/1.1" 200 40969 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.217
+125.180.70.189 - - [26/Feb/2026:20:41:23 +0000] "POST /api/orders HTTP/1.1" 200 4006 "https://example.com" "python-requests/2.31.0" 0.782
+34.167.189.102 - - [26/Feb/2026:20:44:19 +0000] "GET /api/products HTTP/1.1" 200 45092 "-" "python-requests/2.31.0" 1.867
+63.127.50.184 - - [26/Feb/2026:20:47:21 +0000] "GET /favicon.ico HTTP/1.1" 302 11836 "https://google.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.411
+125.180.70.189 - alice [26/Feb/2026:20:47:31 +0000] "POST /api/orders HTTP/1.1" 204 17118 "-" "curl/7.88.1" 2.337
+125.180.70.189 - alice [26/Feb/2026:20:52:18 +0000] "GET /index.html HTTP/1.1" 200 45863 "https://example.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 1.064
+245.54.5.73 - - [26/Feb/2026:20:52:20 +0000] "GET /static/app.js HTTP/1.1" 200 4039 "https://example.com/home" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.878
+1.170.88.91 - - [26/Feb/2026:20:52:20 +0000] "GET /contact HTTP/1.1" 500 47478 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.132
+223.96.53.77 - - [26/Feb/2026:20:57:45 +0000] "GET /favicon.ico HTTP/1.1" 200 13201 "-" "python-requests/2.31.0" 0.579
+145.92.77.22 - alice [26/Feb/2026:21:01:01 +0000] "GET /favicon.ico HTTP/1.1" 400 33167 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.206
+2.132.217.78 - - [26/Feb/2026:21:02:08 +0000] "POST /api/login HTTP/1.1" 200 5865 "https://example.com/home" "python-requests/2.31.0" 2.476
+182.5.132.93 - - [26/Feb/2026:21:05:34 +0000] "POST /api/signup HTTP/1.1" 200 29130 "https://example.com" "python-requests/2.31.0" 1.379
+19.197.94.98 - frank [26/Feb/2026:21:09:22 +0000] "PATCH /api/settings HTTP/1.1" 302 12222 "https://example.com" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.693
+125.180.70.189 - - [26/Feb/2026:21:17:22 +0000] "GET /api/users HTTP/1.1" 200 27201 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.241
+182.5.132.93 - alice [26/Feb/2026:21:18:59 +0000] "GET /index.html HTTP/1.1" 200 3978 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.47
+52.230.175.37 - bob [26/Feb/2026:21:29:16 +0000] "GET /api/users HTTP/1.1" 200 3507 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.1
+52.230.175.37 - - [26/Feb/2026:21:30:04 +0000] "GET /api/metrics HTTP/1.1" 201 32480 "-" "python-requests/2.31.0" 1.996
+2.74.165.92 - bob [26/Feb/2026:21:36:03 +0000] "PATCH /api/settings HTTP/1.1" 302 9751 "-" "python-requests/2.31.0" 0.808
+2.74.165.92 - - [26/Feb/2026:21:37:05 +0000] "DELETE /api/users/42 HTTP/1.1" 200 16691 "https://example.com" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 2.123
+63.127.50.184 - bob [26/Feb/2026:21:37:25 +0000] "GET /api/metrics HTTP/1.1" 200 36107 "-" "python-requests/2.31.0" 0.935
+153.104.78.41 - - [26/Feb/2026:21:39:13 +0000] "POST /api/login HTTP/1.1" 200 15831 "-" "python-requests/2.31.0" 0.409
+153.104.78.41 - alice [26/Feb/2026:21:43:43 +0000] "GET /api/products HTTP/1.1" 200 17649 "https://example.com" "python-requests/2.31.0" 0.307
+105.131.124.168 - - [26/Feb/2026:21:47:37 +0000] "GET /api/orders/123 HTTP/1.1" 500 38349 "-" "-" 2.229
+173.169.205.142 - - [26/Feb/2026:21:47:45 +0000] "POST /api/orders HTTP/1.1" 200 33047 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.273
+233.251.211.2 - - [26/Feb/2026:21:52:56 +0000] "GET /api/search?q=shoes HTTP/1.1" 201 24428 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.581
+52.230.175.37 - - [26/Feb/2026:22:01:27 +0000] "GET /contact HTTP/1.1" 200 23682 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.046
+85.211.26.32 - - [26/Feb/2026:22:02:21 +0000] "GET /about HTTP/1.1" 200 27294 "https://google.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.79
+105.131.124.168 - frank [26/Feb/2026:22:03:54 +0000] "GET /about HTTP/1.1" 500 2673 "https://google.com" "-" 0.558
+32.44.5.72 - bob [26/Feb/2026:22:04:08 +0000] "GET /static/style.css HTTP/1.1" 200 7792 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.256
+85.211.26.32 - frank [26/Feb/2026:22:07:42 +0000] "GET /index.html HTTP/1.1" 400 21442 "-" "curl/7.88.1" 0.414
+153.104.78.41 - bob [26/Feb/2026:22:09:56 +0000] "GET /api/products HTTP/1.1" 200 15096 "https://google.com" "python-requests/2.31.0" 2.365
+153.104.78.41 - bob [26/Feb/2026:22:11:13 +0000] "GET /contact HTTP/1.1" 404 31335 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 2.016
+2.74.165.92 - - [26/Feb/2026:22:18:42 +0000] "GET /contact HTTP/1.1" 201 7345 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.138
+145.92.77.22 - alice [26/Feb/2026:22:23:07 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 9645 "https://google.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 0.307
+182.5.132.93 - - [26/Feb/2026:22:26:17 +0000] "GET /favicon.ico HTTP/1.1" 200 41274 "https://google.com" "-" 1.234
+51.157.118.11 - - [26/Feb/2026:22:27:45 +0000] "GET /api/metrics HTTP/1.1" 200 9034 "https://example.com/home" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.578
+125.180.70.189 - - [26/Feb/2026:22:30:06 +0000] "GET /contact HTTP/1.1" 200 923 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.594
+105.131.124.168 - bob [26/Feb/2026:22:31:16 +0000] "POST /api/login HTTP/1.1" 200 14740 "https://example.com/home" "curl/7.88.1" 2.344
+182.5.132.93 - - [26/Feb/2026:22:37:13 +0000] "POST /api/login HTTP/1.1" 403 14189 "-" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.619
+124.231.30.229 - alice [26/Feb/2026:22:38:30 +0000] "GET /static/style.css HTTP/1.1" 200 41111 "https://example.com" "curl/7.88.1" 1.736
+105.131.124.168 - - [26/Feb/2026:22:41:54 +0000] "POST /api/orders HTTP/1.1" 200 19030 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.493
+138.230.15.222 - - [26/Feb/2026:22:42:55 +0000] "GET /api/orders/123 HTTP/1.1" 200 42058 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.467
+19.197.94.98 - - [26/Feb/2026:22:45:08 +0000] "GET /api/products HTTP/1.1" 200 6239 "https://google.com" "python-requests/2.31.0" 2.202
+223.96.53.77 - - [26/Feb/2026:22:46:40 +0000] "POST /api/login HTTP/1.1" 201 2294 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.36
+245.54.5.73 - frank [26/Feb/2026:22:47:53 +0000] "PATCH /api/settings HTTP/1.1" 404 26752 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 0.268
+19.197.94.98 - - [26/Feb/2026:22:51:51 +0000] "GET /health HTTP/1.1" 200 37754 "-" "curl/7.88.1" 1.506
+231.184.25.247 - frank [26/Feb/2026:22:52:30 +0000] "GET /static/style.css HTTP/1.1" 201 43693 "https://example.com" "curl/7.88.1" 0.314
+105.131.124.168 - - [26/Feb/2026:22:52:41 +0000] "PATCH /api/settings HTTP/1.1" 200 27936 "https://example.com" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 1.54
+132.27.57.235 - - [26/Feb/2026:22:54:27 +0000] "PATCH /api/settings HTTP/1.1" 200 10342 "https://google.com" "python-requests/2.31.0" 1.823
+223.96.53.77 - - [26/Feb/2026:22:55:29 +0000] "POST /api/login HTTP/1.1" 200 10907 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.11
+1.170.88.91 - - [26/Feb/2026:22:55:55 +0000] "GET /api/metrics HTTP/1.1" 200 3572 "-" "curl/7.88.1" 1.569
+212.119.8.115 - - [26/Feb/2026:22:55:57 +0000] "GET /api/products HTTP/1.1" 403 9806 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 0.358
+212.119.8.115 - - [26/Feb/2026:22:56:35 +0000] "GET /index.html HTTP/1.1" 500 43751 "https://google.com" "curl/7.88.1" 0.927
+173.169.205.142 - - [26/Feb/2026:23:03:04 +0000] "GET /api/products HTTP/1.1" 404 30392 "-" "curl/7.88.1" 0.29
+138.230.15.222 - - [26/Feb/2026:23:10:28 +0000] "POST /api/login HTTP/1.1" 200 15389 "https://example.com" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0" 2.289
+153.104.78.41 - - [26/Feb/2026:23:12:38 +0000] "PATCH /api/settings HTTP/1.1" 200 1800 "-" "curl/7.88.1" 2.176
+34.167.189.102 - - [26/Feb/2026:23:20:16 +0000] "PUT /api/users/7 HTTP/1.1" 201 9695 "https://google.com" "curl/7.88.1" 1.516
+19.197.94.98 - frank [26/Feb/2026:23:26:10 +0000] "GET /api/products HTTP/1.1" 404 9691 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Safari/537.36" 2.436
+193.9.50.227 - alice [26/Feb/2026:23:28:50 +0000] "GET /contact HTTP/1.1" 200 33644 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 0.439
+145.92.77.22 - - [26/Feb/2026:23:30:46 +0000] "GET /health HTTP/1.1" 200 17779 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 1.184
+105.131.124.168 - frank [26/Feb/2026:23:31:30 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 16035 "-" "-" 2.158
+153.104.78.41 - - [26/Feb/2026:23:33:06 +0000] "POST /api/signup HTTP/1.1" 503 28548 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.027
+32.44.5.72 - bob [26/Feb/2026:23:36:46 +0000] "GET /favicon.ico HTTP/1.1" 404 22673 "-" "Mozilla/5.0 (X11; Linux x86_64; rv:109.0) Gecko/20100101 Firefox/115.0" 0.524
+2.74.165.92 - - [26/Feb/2026:23:38:26 +0000] "POST /api/orders HTTP/1.1" 200 39185 "-" "curl/7.88.1" 2.043
+212.119.8.115 - - [26/Feb/2026:23:42:00 +0000] "GET /favicon.ico HTTP/1.1" 403 27734 "https://example.com/home" "python-requests/2.31.0" 0.46
+223.96.53.77 - - [26/Feb/2026:23:45:49 +0000] "GET /api/products HTTP/1.1" 200 44472 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) Mobile/15E148" 1.421
+173.158.61.209 - - [26/Feb/2026:23:49:08 +0000] "GET /api/search?q=shoes HTTP/1.1" 200 45625 "https://example.com" "curl/7.88.1" 1.696
+2.74.165.92 - - [26/Feb/2026:23:49:53 +0000] "GET /api/users HTTP/1.1" 200 1182 "https://example.com" "-" 0.081
+153.104.78.41 - - [26/Feb/2026:23:58:31 +0000] "GET /index.html HTTP/1.1" 200 38026 "https://example.com" "Googlebot/2.1 (+http://www.google.com/bot.html)" 2.145
